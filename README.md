@@ -1,4 +1,4 @@
-# Aria: Premium AI Rewards Concierge 🎁
+# Aria: Premium AI Rewards Concierge 
 
 Aria is a premium conversational AI rewards concierge built for loyalty programs. Aria helps members track their points balance, check points expiry, search for eligible rewards based on regional and tier constraints, and instantly redeem vouchers.
 
@@ -6,9 +6,9 @@ The application features live AI reasoning (using Anthropic Claude and Groq Llam
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-### ✅ Core (Brief Requirements)
+###  Core (Brief Requirements)
 
 * **Proactive Greeting** — Aria greets user on portal open with personalised recommendations
 * **Natural Multi-Turn Dialogue** — No forms, no dropdowns, just conversation
@@ -16,7 +16,7 @@ The application features live AI reasoning (using Anthropic Claude and Groq Llam
 * **End-to-End Redemption** — Full flow completed inside the chat
 * **Strict Validation** — Eligibility, balance, region, tier checked before every redemption
 
-### 🌟 Innovations (Beyond the Brief)
+###  Innovations (Beyond the Brief)
 
 1. **Aspirational Earn Mode**
    * When a user can't afford a reward, Aria doesn't say "insufficient points." It shows the exact shortfall and generates personalised earn options — dining at partner restaurants, referring friends, card signup, or buying points directly.
