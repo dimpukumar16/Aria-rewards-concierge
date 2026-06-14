@@ -6,27 +6,32 @@ The application features live AI reasoning (using Anthropic Claude and Groq Llam
 
 ---
 
-## Key Features
+## 🚀 Key Features
 
-1. **User-Specific Inventory & Isolation**:
-   - Each user profile has an isolated `available_rewards` catalog.
-   - Upon a successful redemption, the reward is deleted directly from their database catalog so that it will not affect other members and cannot be double-redeemed.
-   
-2. **Dynamic Frontend Card Hiding**:
-   - The React chatbot interface extracts and renders clickable reward card widgets.
-   - Once a reward is redeemed and deleted from the database catalog, the corresponding card widget is automatically and dynamically hidden from the chat feed.
+### ✅ Core (Brief Requirements)
 
-3. **Conversational Guardrails**:
-   - The AI reasoner has strict system instructions to only discuss and handle Kobie rewards, points, or loyalty tier options.
-   - Any unrelated topics (such as general knowledge, coding, politics) are politely redirected back to their loyalty profile details.
+* **Proactive Greeting** — Aria greets user on portal open with personalised recommendations
+* **Natural Multi-Turn Dialogue** — No forms, no dropdowns, just conversation
+* **Transparent Reasoning** — Aria explains why it recommends each reward
+* **End-to-End Redemption** — Full flow completed inside the chat
+* **Strict Validation** — Eligibility, balance, region, tier checked before every redemption
 
-4. **Fuzzy Search & Intent Synonym Mapping**:
-   - Search-synonym intents (such as `"list rewards"`, `"vouchers"`, `"available"`, etc.) are dynamically normalized to the `"search"` intent.
-   - Generic searches (e.g. `"available rewards"`) are intercepted to prevent literal keyword filtering, successfully returning all currently available vouchers.
+### 🌟 Innovations (Beyond the Brief)
 
-5. **Security Gates (Idempotency & Rate Limiting)**:
-   - Built-in idempotency ledgers block duplicate voucher issuance from double-clicking.
-   - Rate limiters prevent rapid submission abuse (max 1 transaction per 3 seconds per user).
+1. **Aspirational Earn Mode**
+   * When a user can't afford a reward, Aria doesn't say "insufficient points." It shows the exact shortfall and generates personalised earn options — dining at partner restaurants, referring friends, card signup, or buying points directly.
+
+2. **Hallucination-Proof Engine**
+   * Every recommendation is grounded in tool outputs from validated data. Claude never invents reward names, points costs, or terms.
+
+3. **Hinglish & Code-Mixed Language Support**
+   * Handles inputs like "Mujhe kuch food wala chahiye" natively. 200+ Hinglish stop-words, category mappings, and intent patterns built in.
+
+4. **Points Expiry Urgency Engine**
+   * Proactively alerts users about expiring points and surfaces rewards they can redeem right now before they lose them.
+
+5. **Pre-Loading Engine**
+   * User profile, eligible rewards, and recommendations are fetched the moment the chat opens — zero lag on first message.
 
 ---
 
